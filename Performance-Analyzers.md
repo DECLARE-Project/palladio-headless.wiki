@@ -19,6 +19,6 @@ With these interfaces it is easy to implement a custom performance analyzer for 
 
 The `PcmLqnsAnalyzer` analyzes a Palladio Component Model (PCM) with the LQNS solver provided by Palladio. The `Pcm2LqnsAnalyzer` is capable of running the analysis without an Eclipse environment nor a graphical user interface. The analysis can be configured with the options available in `PcmLqnsAnalyzerConfig`:
 
-- Output path: A folder where the LQNS input and output files are stored. By default, a temporary directory using `java.nio.file.Files.createTempDirectory()` is used.
-- Usage model: The file name of the usage model. Defaults to "default.usagemodel".
-- Allocation model: The file name of the allocation model. Defaults to "default.allocation".
+- *Output path*: A folder where the LQNS input and output files are stored. By default, a temporary directory using `java.nio.file.Files.createTempDirectory()` is used.
+- *Usage model*: The file name of the usage model. Defaults to "default.usagemodel".
+- *Allocation model*: The file name of the allocation model. Defaults to "default.allocation".

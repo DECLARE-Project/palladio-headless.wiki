@@ -9,3 +9,16 @@ There are three important interfaces:
 **AnalysisContext:** The `AnalysisContext` provides a single `analyze()` method that performs the actual analysis. It has been configured by the `PerformanceAnalyzer` to analyze a single system with a certain configuration. The analysis returns a `PerformanceResult`.
 
 **PerformanceResult:** A `PerformanceResult` is a collection of `PerformanceMetrics` attached to elements of the model under analysis. Hence, each result is related to a certain part of the model. The result values are value objects and provide very fine-grained semantics to what the analysis results mean.
+
+With these interfaces it is easy to implement a custom performance analyzer for a certain model.
+
+
+# Available Performance Analyzers
+
+## Pcm2LqnsAnalyzer
+
+The `PcmLqnsAnalyzer` analyzes a Palladio Component Model (PCM) with the LQNS solver provided by Palladio. The `Pcm2LqnsAnalyzer` is capable of running the analysis without an Eclipse environment nor a graphical user interface. The analysis can be configured with the options available in `PcmLqnsAnalyzerConfig`:
+
+- Output path: A folder where the LQNS input and output files are stored. By default, a temporary directory using `java.nio.file.Files.createTempDirectory()` is used.
+- Usage model: The file name of the usage model. Defaults to "default.usagemodel".
+- Allocation model: The file name of the allocation model. Defaults to "default.allocation".

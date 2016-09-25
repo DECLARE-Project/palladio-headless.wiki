@@ -3,11 +3,11 @@
 # Overview
 
 <div class="mermaid">
-        graph LR
-            A-->B
-            B-->C
-            C-->A
-            D-->C
+graph LR
+    A-->B
+    B-->C
+    C-->A
+    D-->C
 </div>
 
 

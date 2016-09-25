@@ -1,4 +1,4 @@
-Welcome to the palladio-lqns-headless wiki!
+Welcome to the Palladio Headless wiki!
 
 ## Table of Contents
 
